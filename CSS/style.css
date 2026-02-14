@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-shadow: border-box;
+}
+#noel{
+    font-family: "Honk";
+    position: fixed;
+    top: 50%;
+    left: 37%;
+    font-size: 100px;
+}
+#noa{
+    font-family: "Honk";
+}
+#Ambidextrious{
+    font-family: "Honk";
+}
+
